@@ -706,3 +706,7 @@ main > section:has(#carouselMain) {
     padding-top: 18px;
     z-index: 5;
 }
+#totalCount {
+  align-self: center;
+  margin: 0;
+}
