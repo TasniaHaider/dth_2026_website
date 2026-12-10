@@ -1,5 +1,5 @@
 
-# Page 4: AI Voice-Cloning Scams in Denmark
+# AI Voice-Cloning Scams in Denmark
 
 ## 1. What is the scam?
 
