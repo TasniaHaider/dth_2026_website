@@ -15,3 +15,5 @@ The main danger is that people often trust familiar voices. However, hearing som
 One possible solution is to introduce a verification system for unusual or large financial requests. Employees could be required to confirm payment instructions through a separate phone number or an internal company system. Families could also agree on a private code word for emergency calls.
 
 This would make it harder for criminals to succeed because a copied voice alone would not be enough to convince
+
+<iframe src="../assets/scam-animation.html" width="100%" height="850" style="border:none; border-radius:12px;" title="Animated AI scam diagram"></iframe>
