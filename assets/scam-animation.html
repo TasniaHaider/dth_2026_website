@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Scam – Systems Thinking</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f5ef;
+  padding: 20px;
+  text-align: center;
+  color: #172b4d;
+}
+
+h2 {
+  color: #172b4d;
+}
+
+.flow {
+  max-width: 650px;
+  margin: 25px auto;
+}
+
+.step {
+  background: white;
+  border: 2px solid #233e68;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 8px auto;
+  font-size: 17px;
+  font-weight: bold;
+  animation: glow 5s infinite;
+}
+
+.step:nth-child(1) { animation-delay: 0s; }
+.step:nth-child(3) { animation-delay: 1s; }
+.step:nth-child(5) { animation-delay: 2s; }
+.step:nth-child(7) { animation-delay: 3s; }
+.step:nth-child(9) { animation-delay: 4s; }
+
+.arrow {
+  font-size: 25px;
+  animation: move 1s infinite alternate;
+}
+
+.prevention {
+  background: #dcefe4;
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 25px;
+}
+
+.loop {
+  color: #a33b35;
+  font-weight: bold;
+  margin: 20px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes glow {
+  0%, 15%, 100% {
+    background: white;
+    transform: scale(1);
+  }
+  8% {
+    background: #fce4b5;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes move {
+  from { transform: translateY(0); }
+  to { transform: translateY(6px); }
+}
+
+@keyframes pulse {
+  50% { opacity: 0.4; }
+}
+</style>
+</head>
+
+<body>
+
+<h2>How an AI Voice-Cloning Scam Works</h2>
+
+<div class="flow">
+  <div class="step">🕵️ Scammers</div>
+  <div class="arrow">↓</div>
+  <div class="step">🤖 AI Voice-Cloning Tools</div>
+  <div class="arrow">↓</div>
+  <div class="step">📱 Phone / WhatsApp</div>
+  <div class="arrow">↓</div>
+  <div class="step">👤 Employee (Victim)</div>
+  <div class="arrow">↓</div>
+  <div class="step">🏦 Company / Bank</div>
+  <div class="arrow">↓</div>
+  <div class="step">👮 Police</div>
+</div>
+
+<div class="loop">
+  ↻ Successful scams can encourage more attempts
+</div>
+
+<div class="prevention">
+  <h3>How can we prevent it?</h3>
+  <p>✓ Verify unusual requests through another channel</p>
+  <p>✓ Train employees to recognise suspicious calls</p>
+  <p>✓ Use payment security checks</p>
+  <p>✓ Raise awareness about AI voice fraud</p>
+</div>
+
+</body>
+</html>
