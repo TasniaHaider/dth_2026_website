@@ -468,3 +468,70 @@ footer {
     margin: 15px;
   }
 }
+
+/* FIX: restore horizontal flex layouts */
+.flex {
+  display: flex;
+}
+
+#navBar nav {
+  margin-left: auto;
+}
+
+#navBar nav ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#navBar nav ul li {
+  margin: 0;
+}
+
+.navLink {
+  white-space: nowrap;
+}
+
+/* FIX: carousel card layout */
+#carouselMain {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: center;
+  gap: 18px;
+}
+
+#carouselMain .outOfFocusArt {
+  flex: 0 0 18%;
+  width: 18%;
+}
+
+#carouselMain .inFocusArt {
+  flex: 0 0 64%;
+  width: 64%;
+  min-width: 0;
+}
+
+@media (max-width: 700px) {
+  #navBar nav {
+    width: 100%;
+    margin: 10px auto 0;
+  }
+
+  #navBar nav ul {
+    justify-content: center;
+  }
+
+  #carouselMain .outOfFocusArt {
+    display: none;
+  }
+
+  #carouselMain .inFocusArt {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+}
+
