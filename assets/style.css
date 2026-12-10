@@ -1,712 +1,470 @@
-/* root setup */
 
-/* here we import the Lexend font from Google fonts. You can browse other fonts at https://fonts.google.com/*/
-@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap');
 
-/* here we set up project specific variables - this way we can keep the style consistent across all pages and elements. You can also create variable names for specific fonts and other elements */
 :root {
+  --ink: #302747;
+  --plum: #403354;
+  --coral: #e98d83;
+  --peach: #fce8dc;
+  --mint: #c5e3d6;
+  --lavender: #ded3f1;
+  --yellow: #f4d77e;
+  --cream: #fff9f2;
   --white: #ffffff;
-  --black: #000000;
-  --blue: #5899e2;
-  --light-blue: #d6eaff;
-  --green: #9de38c;
-  --purple: #ceaeea;
-  --red: #f22c43;
-  --yellow: #fddd0d;
-  --projectFont: Lexend, Arial, sans-serif;
 }
 
-/* individual element styles */
+* {
+  box-sizing: border-box;
+}
 
 body {
-  font-family: var(--projectFont);
-  padding: 0;
   margin: 0;
-  font-weight: 300;
+  padding: 0;
+  font-family: 'Lexend', Arial, sans-serif;
+  background: linear-gradient(135deg, #fff1e8, #f3eafa, #e8f4ed);
+  color: var(--ink);
+  line-height: 1.75;
 }
 
-/* some of HTML elements come with element specific style, we want to remove it so we can style them ourselves */
 a {
-  color: inherit; /* the "inherit" property ensures that the element uses the same style as its parent - an element specific style will overwrite this property*/
-  text-decoration: inherit;
+  color: inherit;
+  text-decoration: none;
 }
 
 ul {
   list-style: none;
+  padding: 0;
 }
 
 section {
-  margin-bottom: 50px;
+  margin-bottom: 45px;
 }
 
-/* navigation bar */
+/* Top banner */
+
+.site-banner {
+  background: linear-gradient(120deg, #403354, #76577f, #b97878);
+  color: white;
+  text-align: center;
+  padding: 48px 20px;
+  border-bottom: 6px solid var(--yellow);
+}
+
+.site-banner h1 {
+  font-size: 38px;
+  margin: 12px 0;
+  color: white;
+}
+
+.site-banner p {
+  color: #fff0e8;
+}
+
+.site-banner .site-tagline {
+  color: var(--yellow);
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Navigation */
+
+header {
+  background: var(--cream);
+}
+
 #navBar {
+  background: var(--cream);
+  padding: 15px 7%;
   justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 2px solid #edc9bc;
 }
 
 #navBar>a {
+  color: var(--plum);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+#totalCount {
   align-self: center;
-  transition: ease-in-out, 0.3s;
+  margin: 0;
 }
 
-.navLink,
-.footerLinks {
-  margin-left: 20px;
-  transition: ease-in-out, 0.3s;
+.navLink {
+  display: inline-block;
+  margin: 5px;
+  padding: 9px 14px;
+  border-radius: 20px;
+  background: var(--lavender);
+  color: var(--plum);
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
 }
 
-#navBar>a:hover {
-  color: var(--green);
-  cursor: pointer;
-}
 .navLink:hover {
-  color: var(--blue);
-  cursor: pointer;
+  background: var(--coral);
+  color: white;
+  transform: translateY(-2px);
 }
 
-/* hero banner */
+/* Page hero */
 
 #pageHero {
-  background-image: url("./images/skagen.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  height: 40vh;
+  background: linear-gradient(120deg, #c5e3d6, #ded3f1, #fce8dc);
+  min-height: 110px;
+  height: auto;
+  margin: 20px 7%;
+  border-radius: 18px;
+  overflow: hidden;
 }
 
 #bannerShadow {
-  background-color: rgba(160, 213, 240, 0.447);
-  height: 100%;
+  background: transparent;
+  min-height: 110px;
+  padding: 15px;
+  align-items: center;
 }
 
-h1 {
-  width: 100%;
-  padding: 0;
-  align-self: center;
+#bannerShadow h1 {
+  color: var(--plum);
+  font-size: 27px;
   text-align: center;
+  margin: 0;
 }
 
-/* carousel articles */
+/* Main content */
+
+main {
+  max-width: 1050px;
+  margin: 35px auto;
+  padding: 0 25px;
+}
+
+#content {
+  background: var(--cream);
+  border: 1px solid #eadbd7;
+  border-radius: 20px;
+  padding: 32px 38px;
+  margin: 25px auto 35px;
+  box-shadow: 0 8px 25px rgba(64, 51, 84, 0.07);
+}
+
+#content h1 {
+  background: linear-gradient(120deg, #403354, #76577f);
+  color: white;
+  padding: 22px;
+  border-radius: 14px;
+  text-align: center;
+  font-size: 30px;
+}
+
+#content h2 {
+  color: #a45e70;
+  font-size: 23px;
+  margin-top: 30px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--yellow);
+}
+
+#content h3 {
+  color: var(--plum);
+}
+
+#content p {
+  color: #51485b;
+  font-size: 15px;
+  line-height: 1.85;
+  margin-bottom: 18px;
+}
+
+#content ul {
+  list-style: disc;
+  padding-left: 25px;
+}
+
+#content li {
+  margin-bottom: 10px;
+}
+
+#content strong {
+  color: var(--plum);
+  font-weight: 700;
+}
+
+#content a {
+  color: #a45e70;
+  text-decoration: underline;
+}
+
+#content a:hover {
+  color: #403354;
+}
+
+#content img {
+  display: block;
+  max-width: 100%;
+  max-height: 360px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  margin: 22px auto;
+  border-radius: 14px;
+}
+
+/* Carousel */
+
+main > section:has(#carouselMain) {
+  position: relative;
+  max-width: 1100px;
+  margin: 45px auto;
+  padding: 0 55px;
+}
 
 #carouselMain {
+  position: relative;
   justify-content: center;
-  aspect-ratio: 6 / 3;
+  align-items: stretch;
+  width: 100%;
+  aspect-ratio: auto;
 }
 
 .carouselArt {
   padding: 20px;
-  aspect-ratio: 4 / 3;
+  border-radius: 18px;
+  border: 1px solid rgba(64, 51, 84, 0.12);
+  box-shadow: 0 8px 22px rgba(64, 51, 84, 0.09);
   overflow: hidden;
   position: relative;
-  transition: ease-out, 1s;
+  transition: 0.4s ease;
+  aspect-ratio: auto;
 }
 
-.carouselArt::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 50px;
-  background: linear-gradient(to bottom, transparent, var(--white));
-  pointer-events: none;
+.carouselArt:nth-child(1) {
+  background: var(--mint);
+}
+
+.carouselArt:nth-child(2) {
+  background: var(--peach);
+}
+
+.carouselArt:nth-child(3) {
+  background: var(--lavender);
+}
+
+.carouselArt h3 {
+  color: var(--plum);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.carouselArt p {
+  color: #51485b;
+  font-size: 14px;
+  line-height: 1.7;
 }
 
 .carouselArt img {
   width: 100%;
-  aspect-ratio: 2 / 1;
-  background-color: var(--light-blue);
+  max-height: 210px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.5);
 }
 
-#carouselBtnContainer {
-  width: 100%;
-  justify-content: center;
-  margin-top: 20px;
-}
-
-.carouselBtn {
-  background-color: var(--white);
-  outline: none;
-  border: none;
-  color: var(--blue);
-  font-size: 48px;
-  margin: 0 40px;
-  transition: ease-in-out, 0.3s;
-}
-
-.carouselBtn:hover {
-  cursor: pointer;
-  color: var(--green);
-  transform: scale(1.3);
-}
-
-/* footer */
-
-footer {
-  background-color: var(--light-blue);
-  margin: 0;
-}
-
-#footerBody{
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  height: 100px;
-  margin: 0;
-  padding: 0;
-}
-
-
-
-/* style classes */
-
-.flex {
-  display: flex;
-  flex-wrap: nowrap;
-  flex-direction: row;
-}
-
-.defaultPageMargin {
-  margin: 0 10%;
-}
-
-.blueText {
-  color: var(--blue);
-}
-
-.redText {
-  color: var(--red);
-}
-
-.lightText {
-  font-weight: 200;
-}
-
-/* markdown content */
-
-/* markdown cannot add classes, so the first paragraph after a headline gets the light style this way */
-main h2 + p {
-  font-weight: 200;
-}
-
-/* the resets at the top remove link colours and bullets everywhere, so we give them back inside main */
-main a {
-  color: var(--blue);
-  text-decoration: underline;
-}
-
-main ul {
-  list-style: disc;
-}
-
-main strong {
+.carouselArt a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 9px 16px;
+  background: var(--plum);
+  color: white;
+  border-radius: 20px;
+  font-size: 13px;
   font-weight: 600;
+  position: relative;
+  z-index: 5;
 }
 
-main img {
-  max-width: 100%;
+.carouselArt a:hover {
+  background: #a45e70;
+}
+
+.carouselArt::after {
+  display: none;
 }
 
 .outOfFocusArt {
   width: 15%;
-  font-weight: 100;
-}
-.outOfFocusArt h3 {
   font-weight: 300;
 }
 
 .inFocusArt {
   width: 70%;
+  min-height: 420px;
 }
 
-.btnDisabled {
-  color: var(--light-blue);
-}
-.btnDisabled:hover {
-  color: var(--light-blue);
-  cursor: auto;
-  transform: scale(1);
-}
-
-#page_two h2 { color: var(--red); }
-
-
-/* NEW ACADEMIC WEBSITE DESIGN */
-
-/* Overall appearance */
-body {
-  background-color: #f7f6f2;
-  color: #263746;
-  font-family: var(--projectFont);
-  line-height: 1.7;
-}
-
-/* Navigation bar */
-#navBar {
-  background-color: #172b3a;
-  color: white;
-  padding: 18px 10%;
-  align-items: center;
-}
-
-#navBar>a {
-  font-size: 20px;
-  font-weight: 600;
-}
-
-.navLink {
-  color: #ffffff;
-  font-size: 14px;
-}
-
-.navLink:hover {
-  color: #9dc7e8;
-}
-
-/* New banner without the beach photograph */
-#pageHero {
-  background-image: linear-gradient(120deg, #172b3a, #345d78);
-  height: 230px;
-}
-
-#bannerShadow {
-  background: transparent;
-}
-
-#pageHero h1 {
-  color: white;
-  font-size: 36px;
-  font-weight: 600;
-  padding: 20px;
-}
-
-/* Main content area */
-main {
-  max-width: 1000px;
-  margin: 45px auto;
-  padding: 0 30px;
-}
-
-main h1 {
-  color: #172b3a;
-  font-size: 32px;
-  text-align: left;
-  margin-bottom: 20px;
-}
-
-main h2 {
-  color: #345d78;
-  font-size: 23px;
-  margin-top: 30px;
-}
-
-main p {
-  font-size: 16px;
-  line-height: 1.8;
-  margin-bottom: 18px;
-}
-
-main img {
-  display: block;
-  width: 100%;
-  max-width: 680px;
-  height: auto;
-  margin: 22px auto;
-  border-radius: 10px;
-}
-
-/* Links */
-main a {
-  color: #315f83;
-}
-
-main a:hover {
-  color: #172b3a;
-}
-
-/* Footer */
-footer {
-  background-color: #172b3a;
-  color: white;
-  padding: 20px;
-}
-
-#footerBody {
-  color: white;
-}
-
-/* Smaller screens */
-@media (max-width: 700px) {
-  #navBar {
-    padding: 15px 5%;
-    flex-wrap: wrap;
-  }
-
-  .navLink {
-    margin-left: 10px;
-  }
-
-  main {
-    margin: 25px auto;
-    padding: 0 18px;
-  }
-
-  #pageHero h1 {
-    font-size: 27px;
-  }
-}
-
-/* Keep page illustrations consistent */
-img {
-    max-width: 100%;
-    max-height: 360px;
-    width: auto;
-    height: auto;
-    object-fit: contain;
-    display: block;
-    margin: 20px auto 30px;
-}
-nav .navLink {
-    display: inline-block;
-    padding: 10px 18px;
-    margin: 5px;
-    background-color: #172b3a !important;
-    color: #ffffff !important;
-    text-decoration: none !important;
-    border-radius: 8px;
-    font-weight: 600;
-    transition: all 0.3s ease;
-}
-
-nav .navLink:hover {
-    background-color: #31536b !important;
-    color: #ffffff !important;
-    transform: translateY(-2px);
-}
-
-/* Improve the article cards */
-.carouselArt {
-    background-color: #ffffff;
-    border-radius: 14px;
-    padding: 18px;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-    overflow: hidden;
-}
-
-.carouselArt h3 {
-    color: #172b3a;
-    font-size: 18px;
-    margin-bottom: 12px;
-}
-
-.carouselArt p {
-    color: #555555;
-    line-height: 1.6;
-    font-size: 14px;
-}
-
-.carouselArt img {
-    border-radius: 8px;
-}
-/* Improve page headings */
-#content h1 {
-    color: #172b3a;
-    font-size: 32px;
-    font-weight: 700;
-    margin-bottom: 20px;
-}
-
-#content h2 {
-    color: #31536b;
-    font-size: 23px;
-    font-weight: 600;
-    margin-top: 28px;
-    margin-bottom: 12px;
-}
-
-#content p {
-    line-height: 1.75;
-    color: #444444;
-}
-/* Improve article spacing */
-#content {
-    padding: 25px 35px;
-}
-
-#content img {
-    margin-top: 20px;
-    margin-bottom: 30px;
-}
-
-#content p {
-    margin-bottom: 18px;
-}
-/* Page title banner */
-#content h1 {
-    background: linear-gradient(135deg, #172b3a, #31536b);
-    color: #ffffff;
-    padding: 25px 20px;
-    border-radius: 12px;
-    text-align: center;
-    margin-bottom: 28px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-}
-/* CLASSIC ELEGANT DESIGN */
-
-/* Elegant typography */
-.site-banner h1,
-#content h1,
-.carouselArt h3 {
-    font-family: Georgia, "Times New Roman", serif;
-}
-
-/* Gold accents */
-.site-banner {
-    border-bottom: 3px solid #c5a66b;
-}
-
-.site-banner .site-tagline {
-    color: #d7bd86;
-    letter-spacing: 3px;
-}
-
-/* Refined navigation */
-#navbar {
-    border-bottom: 1px solid #d8c9aa;
-}
-
-#navbar .navLink {
-    color: #172b3a;
-    font-family: Georgia, "Times New Roman", serif;
-    letter-spacing: 0.4px;
-}
-
-/* Elegant article cards */
-.carouselArt {
-    border: 1px solid #e5dccb;
-    box-shadow: 0 5px 16px rgba(23, 43, 58, 0.08);
-}
-
-.carouselArt h3 {
-    font-size: 19px;
-}
-
-/* Refined section headings */
-#content h2 {
-    font-family: Georgia, "Times New Roman", serif;
-    border-bottom: 1px solid #d8c9aa;
-    padding-bottom: 8px;
-}
-/* Classic elegant background and details */
-
-body {
-    background-color: #eee9df !important;
-}
-
-#content {
-    background-color: #faf8f3;
-    border: 1px solid #e4dac8;
-    border-radius: 12px;
-    padding: 30px 35px;
-    margin-top: 25px;
-    margin-bottom: 30px;
-}
-
-#navbar {
-    background-color: #e9e1d3;
-    padding: 14px;
-    border-bottom: 2px solid #c5a66b;
-}
-
-.carouselArt {
-    background-color: #faf8f3;
-    border: 1px solid #d9c9ad;
-}
-
-.carouselArt h3 {
-    color: #172b3a;
-}
-
-#content h2 {
-    color: #31536b;
-    border-bottom: 1px solid #c5a66b;
-}
-/* Classic elegant title banner */
-.site-banner {
-    background: linear-gradient(135deg, #142b3c, #294b60);
-    color: #ffffff;
-    text-align: center;
-    padding: 45px 20px;
-    width: 100%;
-    box-sizing: border-box;
-    border-bottom: 3px solid #c5a66b;
-}
-
-.site-banner h1 {
-    color: #ffffff;
-    font-family: Georgia, serif;
-    font-size: 36px;
-    margin: 15px 0;
-}
-
-.site-banner p {
-    color: #eee5d5;
-}
-
-.site-banner .site-tagline {
-    color: #d7bd86;
-    letter-spacing: 3px;
-    font-size: 12px;
-}
-/* Refine the page hero */
-#pageHero {
-    background: #eee9df !important;
-    min-height: 90px;
-    height: auto;
-    margin-top: 15px;
-    margin-bottom: 20px;
-    border-radius: 12px;
-    overflow: hidden;
-}
-
-#bannerShadow {
-    background: #eee9df !important;
-    min-height: 90px;
-    height: auto;
-    padding: 15px 25px;
-    align-items: center;
-}
-
-#bannerShadow h1 {
-    color: #172b3a;
-    font-family: Georgia, serif;
-    font-size: 25px;
-    margin: 0;
-}
-/* Classic elegant footer */
-footer {
-    background: #172b3a;
-    border-top: 3px solid #c5a66b;
-    margin-top: 40px;
-    padding: 20px 0;
-}
-
-#footerBody {
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-}
-
-#footerBody p {
-    color: #e5d8bd !important;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 14px;
-    letter-spacing: 0.5px;
-    margin: 0;
-}
-/* Centre carousel and position arrows */
-main > section:has(#carouselMain) {
-    position: relative;
-    max-width: 1100px;
-    width: 100%;
-    margin: 40px auto;
-    padding: 0 60px;
-    box-sizing: border-box;
-}
-
-#carouselMain {
-    width: 100%;
-    margin: 0 auto;
-}
-
-#carouselBtnContainer {
-    position: absolute;
-    top: 50%;
-    left: 0;
-    right: 0;
-    transform: translateY(-50%);
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    margin: 0;
-    padding: 0 5px;
-    box-sizing: border-box;
-    pointer-events: none;
-}
-
-.carouselBtn {
-    pointer-events: auto;
-    background: #172b3a !important;
-    color: #d7bd86 !important;
-    border: 1px solid #c5a66b;
-    border-radius: 50%;
-    width: 42px;
-    height: 42px;
-    font-size: 22px;
-    margin: 0;
-    cursor: pointer;
-}
-
-.carouselBtn:hover {
-    background: #c5a66b !important;
-    color: #172b3a !important;
-}
-
-/* Fix carousel arrow positions */
-#carouselMain {
-    position: relative;
-}
-
-#carouselBtnLeft {
-    position: absolute;
-    left: 0;
-    top: 50%;
-    transform: translateY(-50%);
-    z-index: 10;
-    margin: 0;
-}
-
-#carouselBtnRight {
-    position: absolute;
-    right: 0;
-    top: 50%;
-    transform: translateY(-50%);
-    z-index: 10;
-    margin: 0;
-}
-/* Final carousel card layout fix */
-
-#carouselMain {
-    aspect-ratio: auto !important;
-    align-items: stretch;
+.outOfFocusArt h3 {
+  font-weight: 500;
 }
 
 #carouselMain .carouselArt {
-    aspect-ratio: auto !important;
-    box-sizing: border-box !important;
+  display: flex;
+  flex-direction: column;
 }
 
 #carouselMain .inFocusArt {
-    height: auto !important;
-    min-height: 420px;
-    overflow: hidden !important;
-    display: flex;
-    flex-direction: column;
-    padding: 18px !important;
-    background: #faf8f3 !important;
-    border-radius: 14px;
+  min-height: 420px;
+  overflow: hidden;
 }
 
 #carouselMain .inFocusArt a {
-    position: static !important;
-    display: inline-block;
-    margin-top: auto;
-    padding-top: 18px;
-    z-index: 5;
+  position: static;
+  display: inline-block;
+  margin-top: auto;
+  padding-top: 12px;
 }
-#totalCount {
-  align-self: center;
+
+/* Carousel arrows */
+
+#carouselBtnLeft,
+#carouselBtnRight {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  pointer-events: auto;
+  background: var(--plum);
+  color: var(--yellow);
+  border: 2px solid var(--yellow);
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#carouselBtnLeft {
+  left: 0;
+}
+
+#carouselBtnRight {
+  right: 0;
+}
+
+.carouselBtn:hover {
+  background: var(--coral);
+  color: white;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.btnDisabled {
+  opacity: 0.4;
+  cursor: auto;
+}
+
+/* Character count */
+
+#charCount {
+  text-align: right;
+  color: #8c718b;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* Footer */
+
+footer {
+  background: var(--plum);
+  border-top: 5px solid var(--yellow);
+  margin-top: 45px;
+  padding: 20px;
+}
+
+#footerBody {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 65px;
+}
+
+#footerBody p {
+  color: #fff0e8 !important;
+  font-size: 14px;
   margin: 0;
+}
+
+.blueText {
+  color: var(--plum);
+}
+
+.redText {
+  color: #c45c66;
+}
+
+.lightText {
+  font-weight: 300;
+}
+
+/* Smaller screens */
+
+@media (max-width: 700px) {
+  .site-banner {
+    padding: 30px 15px;
+  }
+
+  .site-banner h1 {
+    font-size: 27px;
+  }
+
+  #navBar {
+    padding: 15px;
+    justify-content: center;
+  }
+
+  #navBar nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navLink {
+    margin: 3px;
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  main {
+    padding: 0 12px;
+  }
+
+  #content {
+    padding: 20px;
+  }
+
+  #content h1 {
+    font-size: 24px;
+  }
+
+  #content h2 {
+    font-size: 20px;
+  }
+
+  main > section:has(#carouselMain) {
+    padding: 0 35px;
+  }
+
+  .outOfFocusArt {
+    display: none;
+  }
+
+  .inFocusArt {
+    width: 100%;
+  }
+
+  #pageHero {
+    margin: 15px;
+  }
 }
