@@ -1,22 +1,24 @@
+
 # Page 4: AI Voice-Cloning Scams in Denmark
 
 ## 1. What is the scam?
 
-An AI voice-cloning scam happens when criminals use artificial intelligence to copy someone's voice and pretend to be that person. They may use the copied voice in a phone call to gain someone's trust and convince them to send money or share private information.
+An AI voice-cloning scam happens when criminals use artificial intelligence (AI) to imitate a real person's voice. Using recordings available online, the technology can create speech that sounds like that person. Scammers use the imitation in a phone call to gain trust and persuade someone to transfer money, share private information or take an action that normally requires approval.
 
-A real example happened in Denmark in October 2026. A criminal used an AI-generated copy of Lars Sandahl Sørensen's voice, the CEO of Dansk Industri (DI), to contact an employee at DI's office in South Korea. The caller spoke Danish and asked the employee to arrange a payment for an allegedly confidential business matter. The conversation was also continued through WhatsApp using a profile with the CEO's name and picture.
-
-The employee became suspicious, and the attempted fraud was stopped before any money was transferred. DI reported the incident to the police. This case shows how AI can make identity fraud more convincing because people may trust a voice they recognise.
+A reported example took place in Denmark in October 2026. Criminals used an AI-generated copy of Lars Sandahl Sørensen's voice, the CEO of Dansk Industri (DI), to contact an employee at DI's office in South Korea. The caller spoke Danish and asked the employee to arrange a payment connected to an allegedly confidential matter. The scammers also impersonated the CEO on WhatsApp. The employee became suspicious, and the attempt was stopped before money was transferred. DI reported the incident to the police. This case shows how a familiar voice can create a false sense of trust. Hearing someone's voice is no longer enough to prove their identity. (Dansk Industri, 2026)
 
 ## 2. Who and what is involved?
 
-Several people and technologies are connected in this type of scam:
+Several actors and technologies are connected in this type of scam:
 
-- **The scammers:** They use AI to copy a person's voice and create a believable story.
-- **The impersonated person:** In this example, Lars Sandahl Sørensen, whose voice and identity were copied without permission.
-- **The victim:** The employee who received the call and was asked to arrange a payment.
-- **AI technology:** Voice-cloning tools create a voice that sounds like the real person.
-- **Communication platforms:** Phone calls and WhatsApp help scammers contact victims and continue conversations.
-- **Organisations and banks:** Their payment procedures and security checks can prevent money from being transferred.
+- **The scammers:** They organise the fraud, choose someone to impersonate and make the payment request.
+- **The impersonated person:** Lars Sandahl Sørensen, whose voice and identity were used without permission. Public recordings can provide material for a voice clone.
+- **The victim:** The employee who receives the call and decides whether the request is genuine.
+- **AI technology:** Voice-cloning tools generate speech that imitates the real person's voice.
+- **Communication platforms:** Phone calls and WhatsApp allow scammers to contact the victim and continue the impersonation.
+- **The organisation and its financial controls:** DI's internal procedures and the bank processing a payment can help prevent a transfer.
 
-These actors are connected because scammers use technology to impersonate someone, communication platforms to reach a victim, and the victim's trust to try to obtain money. If one part of this system fails to recognise the fraud, the scam may succeed.
+The scam depends on the connection between these actors. The cloned voice creates credibility, while the claim that the matter is confidential may pressure the employee to act quickly and avoid asking colleagues for advice. If the employee follows the request without checking it, the organisation's payment procedures may allow the fraud to succeed. However, verifying the request through a separate contact method and following normal approval procedures can interrupt the process. The DI case shows that human judgement and organisational controls still matter.
+
+**Source:** Dansk Industri. (2026, October 29). *DI-medarbejder forsøgt svindlet med Sandahls stemme.* https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/10/di-medarbejder-forsogt-svindlet-med-sandahl-stemme/
+
