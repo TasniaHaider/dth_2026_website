@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 28px 16px;
+  background: #f5f2e9;
+  color: #17324d;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.intro {
+  text-align: center;
+  color: #647386;
+  margin-bottom: 30px;
+}
+
+.flow {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.stage {
+  width: 145px;
+  min-height: 125px;
+  padding: 18px 10px;
+  background: #fff;
+  border: 1px solid #c8d3df;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 5px 15px #17324d12;
+  animation: highlight 12s infinite;
+}
+
+.stage .symbol {
+  font-size: 30px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.stage strong {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.stage:nth-of-type(1) { animation-delay: 0s; }
+.stage:nth-of-type(2) { animation-delay: 2s; }
+.stage:nth-of-type(3) { animation-delay: 4s; }
+.stage:nth-of-type(4) { animation-delay: 6s; }
+.stage:nth-of-type(5) { animation-delay: 8s; }
+.stage:nth-of-type(6) { animation-delay: 10s; }
+
+.arrow {
+  font-size: 27px;
+  color: #b18b49;
+  animation: travel 1s ease-in-out infinite alternate;
+}
+
+@keyframes highlight {
+  0%, 12%, 100% {
+    background: white;
+    border-color: #c8d3df;
+    transform: translateY(0);
+    box-shadow: 0 5px 15px #17324d12;
+  }
+  6% {
+    background: #e4edf9;
+    border-color: #477db5;
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px #477db544;
+  }
+}
+
+@keyframes travel {
+  from { transform: translateX(-3px); }
+  to { transform: translateX(4px); }
+}
+
+.feedback {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 18px;
+  text-align: center;
+  background: #f8e6e3;
+  border: 1px solid #d88a80;
+  border-radius: 12px;
+  color: #873e38;
+  animation: pulse 3s infinite;
+}
+
+@keyframes pulse {
+  50% { box-shadow: 0 0 18px #d88a8060; }
+}
+
+.solution {
+  max-width: 750px;
+  margin: 25px auto 0;
+  padding: 22px;
+  background: #e2eee6;
+  border: 1px solid #9ab9a4;
+  border-radius: 14px;
+}
+
+.solution h3 {
+  font-family: Georgia, serif;
+  text-align: center;
+  margin-top: 0;
+}
+
+.solution p {
+  line-height: 1.8;
+  margin: 7px 0;
+}
+
+@media (max-width: 650px) {
+  .flow { gap: 8px; }
+  .stage { width: 125px; }
+  .arrow { font-size: 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<h2>How an AI Voice-Cloning Scam Works</h2>
+<p class="intro">Follow the chain of events and see where prevention matters.</p>
+
+<div class="flow">
+  <div class="stage">
+    <span class="symbol">🕵️</span>
+    <strong>Scammers</strong>
+  </div>
+  <span class="arrow">→</span>
+  <div class="stage">
+    <span class="symbol">🤖</span>
+    <strong>AI Voice-Cloning Tools</strong>
+  </div>
+  <span class="arrow">→</span>
+  <div class="stage">
+    <span class="symbol">📱</span>
+    <strong>Phone / WhatsApp</strong>
+  </div>
+  <span class="arrow">→</span>
+  <div class="stage">
+    <span class="symbol">👤</span>
+    <strong>Employee (Victim)</strong>
+  </div>
+  <span class="arrow">→</span>
+  <div class="stage">
+    <span class="symbol">🏦</span>
+    <strong>Company / Bank</strong>
+  </div>
+  <span class="arrow">→</span>
+  <div class="stage">
+    <span class="symbol">👮</span>
+    <strong>Police</strong>
+  </div>
+</div>
+
+<div class="feedback">
+  <strong>↻ Feedback loop</strong>
+  <p>Successful scams can encourage criminals to repeat the method and attempt more scams.</p>
+</div>
+
+<div class="solution">
+  <h3>How can we prevent it?</h3>
+  <p>✓ Verify unusual payment requests through another channel.</p>
+  <p>✓ Train employees to recognise suspicious calls.</p>
+  <p>✓ Use payment security checks.</p>
+  <p>✓ Raise awareness about AI voice fraud.</p>
+</div>
+
+</body>
+</html>
+
