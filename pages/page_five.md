@@ -16,4 +16,6 @@ One possible solution is to introduce a verification system for unusual or large
 
 This would make it harder for criminals to succeed because a copied voice alone would not be enough to convince
 
+![Animated AI Voice-Cloning Scam](../assets/ai_voice_scam_animation.gif)
+
 
