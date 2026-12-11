@@ -3,9 +3,10 @@
 
 ## 1. What is the scam?
 
-An AI voice-cloning scam happens when criminals use artificial intelligence (AI) to imitate a real person's voice. Using recordings available online, the technology can create speech that sounds like that person. Scammers use the imitation in a phone call to gain trust and persuade someone to transfer money, share private information or take an action that normally requires approval.
+An AI voice cloning scam is when scammers use AI to clone a real person's voice. They take recordings of the person available on the internet and use the AI to generate speech that sounds exactly like that person. Then the scam is carried out via a phone call in which the cloned voice is used to gain trust and get the victim to part with their money, give away personal details or otherwise do something that they would normally be expected to authorize.
 
-A reported example took place in Denmark in October 2026. Criminals used an AI-generated copy of Lars Sandahl Sørensen's voice, the CEO of Dansk Industri (DI), to contact an employee at DI's office in South Korea. The caller spoke Danish and asked the employee to arrange a payment connected to an allegedly confidential matter. The scammers also impersonated the CEO on WhatsApp. The employee became suspicious, and the attempt was stopped before money was transferred. DI reported the incident to the police. This case shows how a familiar voice can create a false sense of trust. Hearing someone's voice is no longer enough to prove their identity. (Dansk Industri, 2026)
+An example was reported in Denmark in October 2026. Criminals had used AI to generate a copy of Lars Sandahl Sørensen’s voice, CEO of Dansk Industri (DI) to contact an employee at DI’s office in South Korea. The caller spoke Danish and asked the employee to make a payment related to an allegedly confidential matter. The scammers also posed as the CEO on WhatsApp. The employee was suspicious, and the attempt was halted before any money was transferred. The incident was reported to the police by DI. This case is an illustration of how a familiar voice may promote a false sense of trust. No longer can you prove someone's identity just by hearing their voice. (Dansk Industri, 2026).
+
 
 ## 2. Who and what is involved?
 
