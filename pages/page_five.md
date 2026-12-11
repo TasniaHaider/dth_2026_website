@@ -1,4 +1,5 @@
 
+#  Preventing AI Voice-Cloning Scams
 ## 3. What does AI change?
 
 AI makes voice-cloning scams more believable and easier to execute. Previously, a criminal had to either mimic a person’s voice themselves or find someone who sounded similar. AI tools can now produce speech that is very similar to a human voice while using audio recordings. 
