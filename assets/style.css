@@ -654,4 +654,81 @@ body > * {
   to { transform: translate(-180px, -150px); }
 }
 
+/* FLOATING DIGITAL SYMBOLS */
+
+.floating-symbols {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.floating-symbols .symbol {
+  position: absolute;
+  display: block;
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  opacity: 0.30;
+  animation: symbolFloat 9s ease-in-out infinite alternate;
+}
+
+.code-symbol {
+  top: 20%;
+  left: 4%;
+  font-size: 38px;
+  color: #76577f;
+}
+
+.star-symbol {
+  top: 35%;
+  right: 7%;
+  font-size: 34px;
+  color: #d78a77;
+  animation-delay: 2s !important;
+}
+
+.wave-symbol {
+  top: 70%;
+  left: 7%;
+  font-size: 45px;
+  color: #69a98e;
+  animation-delay: 1s !important;
+}
+
+.security-symbol {
+  top: 78%;
+  right: 6%;
+  font-size: 42px;
+  color: #bd9b42;
+  animation-delay: 3s !important;
+}
+
+.dot-symbol {
+  top: 48%;
+  right: 15%;
+  font-size: 30px;
+  color: #9c79b9;
+  animation-delay: 4s !important;
+}
+
+@keyframes symbolFloat {
+  0% {
+    transform: translateY(0) rotate(-8deg);
+  }
+  50% {
+    transform: translateY(-22px) rotate(8deg);
+  }
+  100% {
+    transform: translateY(12px) rotate(-4deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-symbols .symbol {
+    animation: none !important;
+  }
+}
+
+
 
