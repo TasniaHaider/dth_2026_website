@@ -601,7 +601,7 @@ body {
   }
 }
 
-/* FLOATING PASTEL BACKGROUND */
+/* VISIBLE FLOATING BACKGROUND */
 
 body {
   position: relative;
@@ -614,51 +614,44 @@ body::before,
 body::after {
   content: "";
   position: fixed;
-  width: 420px;
-  height: 420px;
+  display: block;
+  width: 350px;
+  height: 350px;
   border-radius: 50%;
-  filter: blur(65px);
-  opacity: 0.38;
+  filter: blur(55px);
+  opacity: 0.65;
   pointer-events: none;
-  z-index: -1;
+  z-index: 0;
 }
 
 body::before {
-  background: #e9b5d4;
-  top: 5%;
-  left: -180px;
-  animation: floatBlobOne 16s ease-in-out infinite alternate;
+  background: #e9a6cf;
+  top: 10%;
+  left: -130px;
+  animation: floatOne 9s ease-in-out infinite alternate;
 }
 
 body::after {
-  background: #a9dfca;
-  right: -180px;
-  bottom: 0;
-  animation: floatBlobTwo 20s ease-in-out infinite alternate;
+  background: #91d9bd;
+  bottom: 5%;
+  right: -130px;
+  animation: floatTwo 12s ease-in-out infinite alternate;
 }
 
-@keyframes floatBlobOne {
-  0% {
-    transform: translate(0, 0) scale(1);
-  }
-  50% {
-    transform: translate(140px, 100px) scale(1.15);
-  }
-  100% {
-    transform: translate(60px, 220px) scale(0.9);
-  }
+/* Keep website content above the floating shapes */
+body > * {
+  position: relative;
+  z-index: 1;
 }
 
-@keyframes floatBlobTwo {
-  0% {
-    transform: translate(0, 0) scale(1);
-  }
-  50% {
-    transform: translate(-120px, -100px) scale(1.2);
-  }
-  100% {
-    transform: translate(-60px, -220px) scale(0.95);
-  }
+@keyframes floatOne {
+  from { transform: translate(0, 0); }
+  to { transform: translate(180px, 160px); }
+}
+
+@keyframes floatTwo {
+  from { transform: translate(0, 0); }
+  to { transform: translate(-180px, -150px); }
 }
 
 
